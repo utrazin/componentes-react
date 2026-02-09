@@ -1,20 +1,42 @@
 .time {
-    text-align: center;
-    padding: 32px;
-    background-blend-mode: multiply;
+  position: relative;
+  text-align: center;
+  padding: 32px;
+  background-blend-mode: multiply;
 }
 
 .time h3 {
-    font-size: 32px;
-    font-family: 'Prata';
-    border-bottom: 4px solid;
-    display: inline-block;
-    padding-bottom: 8px;
+  font-size: 32px;
+  font-family: "Prata";
+  border-bottom: 4px solid;
+  display: inline-block;
+  padding-bottom: 8px;
 }
 
 .time .colaboradores {
-    display: flex;
-    justify-content: space-around;
-    margin-top: 32px;
-    flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.input-cor {
+  position: absolute;
+  top: 35px;
+  right: 50px;
+}
+
+@media screen and (max-width: 550px) {
+  .input-cor {
+    width: 20vw;
+    top: 96px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+
+  .time .colaboradores {
+    margin-top: 72px;
+  }
 }
